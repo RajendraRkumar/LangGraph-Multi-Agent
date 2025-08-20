@@ -1,0 +1,10 @@
+[project]
+name = "crewai-agents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+# Pin below 3.13 because some native deps (e.g. chroma-hnswlib) don't yet ship wheels for 3.13 on Windows.
+requires-python = ">=3.10,<3.12"
+dependencies = [
+	"crewai[tools]"
+]

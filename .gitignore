@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment & secrets
+.env
+*.env
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python version file (optional to commit; ignore by default)
+.python-version
+
+# Byte-compiled / cache (already handled above, extra safety)
+**/__pycache__/
